@@ -1,0 +1,22 @@
+:root {
+  --light-blue: #ADD8E6;
+  --light-yellow: #FFFACD;
+  --beige-white: #F5F5DC;
+  --text-dark: #333333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--beige-white);
+  color: var(--text-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
